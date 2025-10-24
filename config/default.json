@@ -1,0 +1,21 @@
+{
+  "server": {
+    "port": 3000,
+    "welcomeMessage": "Server Listening on Development Mode"
+  },
+  "db": {
+    "path": "mongodb+srv://dilshanpathegamage_db_user:jX5FbQbMe5EwvBlS@clustertestcalendlyauth.8oyi1kn.mongodb.net/?retryWrites=true&w=majority&appName=ClusterTestCalendlyAuth"
+  },
+  "auth": {
+    "accessToken": {
+      "issuer": "Test",
+      "expiresIn": "1h",
+      "secret": "b1d71bf228c6ea04a9cab9011f2c18bb8df66fcc0692581c2bb852b9a60e25d0"
+    },
+    "refreshToken": {
+      "issuer": "Test",
+      "expiresIn": "30d",
+      "secret": "b1d71bf228c6ea04a9cab9011f2c18bb8df66fcc0692581c2bb852b9a60e25d0"
+    }
+  }
+}
